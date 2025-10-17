@@ -1,0 +1,913 @@
+body {
+  background: #000;
+}
+/* Header */
+.site-header .navbar {
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.site-header .navbar-brand img {
+  max-height: 60px;
+}
+
+.site-header .nav-link {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #fff !important;
+  transition: color 0.3s ease;
+}
+
+.site-header .nav-link:hover {
+  color: #FFD700 !important; /* amarelo */
+}
+
+a.navbar-brand {
+  margin-right: 4.5rem;
+}
+
+/* Submenu */
+.dropdown-menu {
+  border-radius: 6px;
+  border: 1px solid #eee;
+  padding: .5rem 0;
+}
+.dropdown-item {
+  font-weight: 500;
+  color: #fff;
+  transition: background .2s ease, color .2s ease;
+}
+a.dropdown-item{
+  color: #fff;
+  font-size: 0.7rem;
+
+}
+ul.dropdown-menu.show{
+  color:#fff;
+  background: #000;
+}
+.dropdown-item:hover {
+  background: #FFD700;
+  color: #000;
+}
+
+/* Mobile até 991px */
+@media (max-width: 991.98px) {
+  .site-header .navbar-brand {
+    margin-bottom: .5rem;
+  }
+  .site-header .navbar-collapse {
+    margin-top: .5rem;
+  }
+  .breadcrumb {
+    margin-top: 6px;
+    margin-bottom: 6px;
+  }
+
+  .navbar-toggler-icon {
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: middle;
+    background-image: var(--bs-navbar-toggler-icon-bg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+  }
+}
+
+/* Bairros */
+section#bairros {
+  background:#000;
+}
+
+.bairros .navbar {
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.bairros .navbar-brand img {
+  max-height: 60px;
+}
+
+.bairros .nav-link {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: #fff !important;
+  transition: color 0.3s ease;
+}
+
+.bairros .nav-link:hover {
+  color: #FFD700 !important; /* amarelo */
+}
+
+a.navbar-brand {
+  margin-right: 4.5rem;
+}
+
+.bairros-section h3 {
+  font-weight: 700;
+  color: #f7d800; /* amarelo Yonder */
+  border-left: 5px solid #f7d800;
+  padding-left: 10px;
+  letter-spacing: 1px;
+}
+
+.card-imovel {
+  border: none;
+  background: transparent;
+  transition: transform 0.3s ease;
+}
+
+.card-imovel img {
+  border-radius: 0;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-imovel:hover {
+  transform: scale(1.03);
+}
+
+.card-imovel .card-footer {
+  font-size: 0.95rem;
+  padding: 8px;
+}
+
+/* Seção de estatísticas */
+.stats-section {
+  min-height: 100vh;
+}
+
+/* Coluna amarela */
+.stats-section .bg-warning {
+  background-color: #FFD700 !important; /* amarelo ouro */
+}
+
+/* Coluna da direita (imagem de fundo) */
+.stats-right {
+  background-image: url(../img/bg/bg-hero.avif);
+  min-height: 100%;
+  padding: 2rem;
+}
+
+.hero-content {
+  height: 750px;
+}
+
+.fw-bold {
+  font-size: 3.2rem;
+}
+
+.p-hero {
+  font-size: 1.3rem;
+}
+
+.bloco {
+  padding: 5px;
+}
+
+.text-uppercase {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.video-background {
+  background: #000;
+}
+
+.video-home {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center center;
+  opacity: 1;
+}
+
+.video-home-2 {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center center;
+  opacity: 1;
+}
+
+#slider {
+  background: #000;
+}
+
+.swiper-slide .col-md-12 a {
+  color:#fff;
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-content {
+  height: 500px;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bg-1 {
+  background-image: url(../img/bg/bg-1.avif);
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
+
+.compromisso {
+  width: 100%;
+    height: 688px;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.compromisso .card {
+  background-color: #fff;
+  border: none;
+  border-radius: 0;
+}
+
+.bg-2 {
+  background-image: url(../img/bg/bg-2.avif);
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
+
+.yondereasy {
+  width: 100%;
+    height: 688px;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.yondereasy .card {
+  background-color: #fff;
+  border: none;
+  border-radius: 0;
+}
+
+.bg-3 {
+  background-image: url(../img/bg/bg-3.avif);
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
+
+.montihaus {
+  width: 100%;
+    height: 688px;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.montihaus .card {
+  background-color: #fff;
+  border: none;
+  border-radius: 0;
+}
+
+.bg-4 {
+  background-image: url(../img/bg/bg-4.avif);
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
+
+.yondercapital {
+  width: 100%;
+    height: 688px;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.yondercapital .card {
+  background-color: #fff;
+  border: none;
+  border-radius: 0;
+}
+
+.bg-5 {
+  background-image: url(../img/bg/bg-5.avif);
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
+
+.yondercare {
+  width: 100%;
+    height: 688px;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.yondercare .card {
+  background-color: #fff;
+  border: none;
+  border-radius: 0;
+}
+.grafico-background {
+  background:#000;
+}
+.grafico {
+  height: 100%;
+  background: #000;
+}
+
+
+.grafico-titulo{
+  background: #000;
+  color: #fff;
+}
+
+.grafico-subtitulo{
+  background: #000;
+  color: #fff;
+}
+
+.grafico-tabela {
+  height: 100%;
+  background: #000;
+}
+
+.grafico-lancamentos {
+  height: 1300px;
+  background: #000;
+}
+
+.grafico-em-obra {
+  height: 1100px;
+  background: #000;
+}
+
+.grafico-pronto {
+  height: 600px;
+  background: #000;
+}
+
+
+@media (max-width: 768px) {
+  .grafico-lancamentos {
+    height: 1000px;
+    background: #000;
+  }
+
+  .grafico-em-obra {
+    height: 800px;
+    background: #000;
+  }
+  
+  .grafico-pronto {
+    height: 400px;
+    background: #000;
+  }
+  
+}
+
+@media (max-width: 425px) {
+  .grafico-lancamentos {
+    height: 800px;
+    background: #000;
+  }
+  
+  .grafico-em-obra {
+    height: 600px;
+    background: #000;
+  }
+  
+  .grafico-pronto {
+    height: 300px;
+    background: #000;
+  }
+}
+
+.contact-background {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.contato {
+  position: relative;
+  min-height: 100vh;
+  background: url("../img/bg/bg-contato.avif") no-repeat center center/cover;
+}
+
+.contato .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55); /* overlay escura */
+}
+
+.contato .container {
+  position: relative;
+  z-index: 2;
+}
+
+.contato label {
+  font-weight: 600;
+  color: #fff;
+}
+
+.contato .btn-warning {
+  background-color: #FFD700;
+  border: none;
+  color: #000;
+}
+
+.contato .btn-warning:hover {
+  background-color: #e6c200;
+  color: #000;
+}
+
+.cta-button {
+  background: #2f4d8e;
+  color: #fff;
+  font-weight: 400;
+  padding: 20px;
+  height: 5rem;
+  font-size: 1.2rem;
+  border-radius: 60px;
+}
+
+.cta-footer {
+  max-height: 200px;
+}
+
+.footer-circle {
+  position: relative;
+  display: inline-block;
+}
+
+.semi-circle {
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  width: 500px;
+  height: 250px;
+  background: black;
+  border-top-left-radius: 250px;
+  border-top-right-radius: 250px;
+  z-index: 0;
+}
+
+
+.footer {
+  font-family: 'Roboto', sans-serif;
+  background: #000;
+}
+
+.footer-image-position {
+  bottom: 90px;
+  position: relative;
+  object-fit: cover;
+  z-index: 9999;
+}
+
+.footer-top {
+  background: url("../img/bg/bg-pattern.avif") repeat;
+}
+
+.footer-top .btn-primary {
+  background-color: #1e3c72; /* azul */
+  border: none;
+}
+.footer-top .btn-primary:hover {
+  background-color: #162d57;
+}
+
+.footer-bottom {
+  background-color: #000;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 744px) {
+  .cta-footer {
+    max-height: 300px;
+  }
+
+}
+
+@media (max-width: 744px) {
+
+
+  .footer-top .d-flex {
+    flex-direction: column; /* imagem em cima, botão embaixo */
+    align-items: center;    /* centraliza tudo */
+    text-align: center;
+    gap: 15px;              /* espaço entre imagem e botão */
+  }
+
+  .footer-circle {
+    margin-right: 0 !important; /* tira espaçamento lateral da imagem */
+  }
+
+  .footer-top button {
+    width: 90%; /* botão ocupa quase toda a largura da tela */
+    max-width: 350px;
+  }
+}
+
+
+@media (max-width: 425px) {
+
+
+  .footer-top {
+    max-height: 300px;
+  }
+
+}
+  
+
+.imovel {
+  background: #000;
+}
+
+.imovel h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.imovel-dados li {
+  margin-bottom: 0.5rem;
+}
+
+.imovel-contato {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+/* Fundo amarelo da section */
+.bg-yellow {
+  background: #ffd600;
+  background-image: url('../img/bg-pattern.webp'); /* opcional */
+  background-size: cover;
+}
+
+/* Tabs personalizadas */
+.custom-tabs {
+  background-color: #000;
+  border-bottom: none;
+  justify-content: center;
+}
+
+.custom-tabs .nav-link {
+  color: #fff;
+  font-weight: 400;
+  border: none;
+  border-radius: 0;
+  padding: 1rem 2rem;
+  transition: all 0.3s ease;
+}
+
+.custom-tabs .nav-link:hover {
+  background-color: #222;
+  color: #ffd600;
+}
+
+.custom-tabs .nav-link.active {
+  background-color: #ffd600;
+  color: #000;
+  font-weight: 600;
+}
+
+.saiba-mais {
+  background: #000;
+}
+
+.saiba-mais .form-wrapper {
+  max-width: 420px;
+  border-radius: 6px;
+}
+
+/* Ajusta inputs */
+.saiba-mais .form-wrapper input,
+.saiba-mais .form-wrapper textarea,
+.saiba-mais .form-wrapper select {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  width: 100%;
+  padding: 10px;
+}
+
+/* Ajuste visual para checkbox gerado com use_label_element */
+.wpcf7 .form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.wpcf7 .form-check input[type="checkbox"] {
+  margin-top: 4px; /* alinhar verticalmente com o texto */
+  width: 18px;
+  height: 18px;
+}
+.wpcf7 .form-check label { /* o label gerado pelo use_label_element */
+  margin: 0;
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.3;
+}
+/* Botão enviar */
+.saiba-mais .form-wrapper input[type="submit"] {
+  background: #ffd600;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: 100%;
+  padding: 12px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.saiba-mais .form-wrapper input[type="submit"]:hover {
+  background: #e6c200;
+}
+
+label {
+  color:#000;
+}
+
+/* Caixa do formulário */
+.form-wrapper {
+  max-width: 420px; /* largura parecida com a do print */
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Campos */
+.form-wrapper .form-control {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+/* Campos focados */
+.form-wrapper .form-control:focus {
+  border-color: #ffd600; /* amarelo ouro */
+  box-shadow: 0 0 6px rgba(255, 214, 0, 0.6);
+  outline: none;
+}
+
+/* Checkbox */
+.form-wrapper .form-check-label {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Botão */
+.form-wrapper .btn-warning {
+  background: #ffd600;
+  border: none;
+  color: #000;
+  padding: 12px;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.form-wrapper .btn-warning:hover {
+  background: #e6c200;
+  color: #000;
+}
+
+.bg-dark {
+  background: #000;
+}
+
+
+.trabalhe-conosco-linha {
+  border: 2px #fff solid;
+  background-color: #000;
+
+}
+
+.trabalhe-conosco-background {
+  background:#000;
+}
+
+.trabalhe-conosco-section {
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+}
+
+.trabalhe-conosco-section h2 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.trabalhe-conosco-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.trabalhe-conosco-section .form-control,
+.trabalhe-conosco-section .form-select {
+  background-color: #fff;
+  border-radius: 0;
+  height: 45px;
+}
+
+.trabalhe-conosco-section .btn-warning {
+  background-color: #ffe600;
+  border: none;
+  padding: 12px 0;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.trabalhe-conosco-section .btn-warning:hover {
+  background-color: #ffeb3b;
+}
+
+.card .icon {
+  width: 40px;
+  height: auto;
+  filter: brightness(1.1);
+}
+
+.card ul {
+  list-style-type: disc;
+  margin-left: 15px;
+  padding-left: 15px;
+  color: #ccc;
+}
+
+
+.btn-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+.btn-whatsapp:hover {
+  background-color: #20b857;
+  transform: scale(1.05);
+}
+
+
+/* --- BOTÃO FLUTUANTE PRINCIPAL --- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #25D366;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  z-index: 1001;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+}
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+  transform: scale(1.05);
+}
+
+/* --- CAIXA EXPANDIDA --- */
+.whatsapp-box {
+  position: fixed;
+  bottom: 100px;
+  right: 25px;
+  width: 320px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+/* --- CABEÇALHO --- */
+.whatsapp-header {
+  background-color: #25D366;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+.whatsapp-header h5 {
+  font-weight: 700;
+  margin: 0;
+}
+.whatsapp-header p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+/* --- OPÇÕES --- */
+.whatsapp-options {
+  padding: 10px 0;
+}
+.whatsapp-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #000;
+  padding: 12px 15px;
+  transition: background 0.3s ease;
+  border-bottom: 1px solid #f1f1f1;
+}
+.whatsapp-option img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+.whatsapp-option:hover {
+  background-color: #f5f5f5;
+}
+
+/* --- RODAPÉ --- */
+.whatsapp-footer {
+  background: #f9f9f9;
+  padding: 8px;
+  font-size: 0.75rem;
+  color: #555;
+}
+
+/* --- ANIMAÇÕES --- */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* --- RESPONSIVO --- */
+@media (max-width: 768px) {
+  .whatsapp-box {
+    width: 90%;
+    right: 5%;
+    bottom: 90px;
+  }
+}
